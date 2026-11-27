@@ -15,3 +15,5 @@ and themes) follows one shared guide: code style, tests, commit messages and
 how releases work. Read it before opening a pull request:
 
 **[Nera contributing guide](https://github.com/seebaermichi/nera/blob/main/CONTRIBUTING.md)**
+
+How the code itself is written is in the [Nera style guide](https://nera.js.org/docs/style-guide/).
